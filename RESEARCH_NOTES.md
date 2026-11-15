@@ -1,6 +1,6 @@
-# Helm — questions, observations, and next tests
+# AI systems research — observations and unresolved questions
 
-**Public summary prepared October 18, 2026.** These are selected summaries of the private project's working records. They are not new experiments, an independently audited result, or a substitute for raw evidence. No private inputs, answer keys, credentials, or internal infrastructure details are included.
+**Original public summary: October 18, 2026. Positioning reviewed November 15, 2026.** This is a historical case study, not an active product prospectus. These are selected summaries of the private project's working records. They are not new experiments, an independently audited result, or a substitute for raw evidence. No private inputs, answer keys, credentials, or internal infrastructure details are included.
 
 ## Case 1: execution is not competence
 
@@ -60,6 +60,10 @@ The immediate subject is practical governance of a small software system: who ca
 
 ## Provenance and access
 
-These summaries were checked against the private Helm project state and narrative records during preparation. The underlying code and raw records are not included here, so a reader cannot independently reproduce these observations from this repository. Any deeper review would require an appropriately scoped, separately arranged evidence/code release.
+These summaries were checked against the private engineering project state (historically Helm/Escapement) and narrative records during preparation. The underlying code and raw records are not included here, so a reader cannot independently reproduce these observations from this repository. Any deeper review would require an appropriately scoped, separately arranged evidence/code release.
 
 I direct and evaluate the project with substantial AI assistance in code and documentation. Upstream StarNet contributions remain separately attributable. The owner and AI-assisted summaries may contain mistakes; limitations and corrections should remain visible.
+
+## November 2026 scope decision
+
+The research record is retained, but a differentiated product opportunity was not established. Competitive overlap, limited resources, and unmet usability and qualification requirements make further product positioning premature. Future implementation requires a concrete externally validated problem and separately authorized scope. Historical labels and evidence remain intact.
