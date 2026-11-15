@@ -1,72 +1,42 @@
-# Helm
-### Learning how AI-assisted work can remain accountable to people
+# AI systems research
+### An exploratory engineering case study (2026)
 
-**An independent, AI-assisted research and engineering project by [Aaron Spoonts](https://thoughtformer.github.io/).**
+**Status: research record retained; standalone product direction not established.** This public repository documents a private, AI-assisted automation experiment formerly called **Helm**, with an internal controls component historically called **Escapement**. These are historical labels, not products being offered or proposed public brands.
 
-[Personal portfolio](https://thoughtformer.github.io/) · [Visual project overview](https://thoughtformer.github.io/helm/) · [Research notes](RESEARCH_NOTES.md) · [Milestones](MILESTONES.md)
+[Personal portfolio](https://thoughtformer.github.io/) · [Case study](https://thoughtformer.github.io/helm/) · [Research notes](RESEARCH_NOTES.md) · [Milestones](MILESTONES.md)
 
-## Why I am doing this
+## Why I explored it
 
-I am working toward a meaningful career transition into AI-related work. My background spans technical systems, troubleshooting, electronics repair and refurbishment, data, and creative technology. It gives me practical experience with complicated problems, but I am still developing the programming and research skills this field requires.
+I wanted to understand whether existing hardware, open-source components, and AI tools could support useful work without disproportionate cost or complexity. Building a prototype exposed more fundamental questions: who authorizes actions, what can be verified independently, and how should a system communicate incomplete or unreliable results?
 
-I tend to stay with a difficult problem, listen to feedback, and keep looking for a workable solution. Helm gives that persistence a direction: learning how AI systems can be useful while remaining understandable, constrained, and answerable to the people using them.
+## What was built and examined
 
-The project began as an attempt to make better use of existing computers and AI tools. Its failures led me toward questions about oversight, authority, verification, and the cost of additional automation. I want to understand those questions through concrete work, and I am looking for opportunities to learn from people with deeper experience.
+The private engineering repository includes a local interface and bridge, narrow record-reconciliation and service-health tasks, explicit file/network/action boundaries, evidence and receipts, and limited provider-connection work. Some narrow deterministic and synthetic tests passed.
 
-## What is Helm?
+**Those results do not establish** a general-purpose assistant, reliable live planning, production-grade safeguards, a broadly qualified model, or an independently usable product. A live planning attempt ended without a usable plan; Windows installation and broader tests revealed blockers. The underlying code and evaluation evidence are private, so this showcase is **not independently reproducible** from these pages.
 
-**Helm** is the project name and the human-facing layer. **Escapement** is its underlying control layer, intended to govern execution, approvals, and evidence.
+## What changed
 
-The intended workflow is simple:
+Competitive research revealed substantial overlap with established agent orchestration, approval, and evaluation products. A distinct customer problem and economic advantage were not established. With limited resources, I chose **not to continue presenting the prototype as a prospective standalone product** or invest in an unvalidated niche. The engineering and lessons remain available for future, separately scoped work if a real need warrants them.
 
-**Describe an outcome → inspect the proposed work → approve consequential actions → examine a result with clear limits.**
+This is a scope and positioning decision, **not** a claim that another product was technically superior in a controlled comparison.
 
-The implementation is an early prototype. This public repository is a **documentation-only showcase**, not the implementation repository or a runnable evaluation package. The implementation and detailed working records remain private. Public summaries below are drawn from those records and are not independently reproduced by this repository.
+## Lessons worth retaining
 
-## The questions I keep coming back to
+- **Execution is not competence.** A task running and producing a receipt does not mean its answer is correct.
+- **Approval needs boundaries.** A model proposing an action is different from a person approving exactly what may run.
+- **Testing has limits.** Structural checks, simulated tasks, and unequal-tool comparisons cannot prove live effectiveness or economic value.
+- **Usability needs evidence.** Passing targeted tests did not overcome all installation and operator-acceptance barriers.
+- **A market matters.** Interesting engineering is not sufficient reason to build a product.
 
-**Who decides what an AI system is allowed to do?**  
-The model should not be able to grant itself tools or expand its own permissions. I am exploring the separation between proposed work and execution authority.
+[Read the case notes and limits](RESEARCH_NOTES.md) · [See the chronology](MILESTONES.md)
 
-**What does a person's approval actually authorize?**  
-A broad instruction to help is different from approval of a particular consequential action. The design ties approval to the exact proposed content and treats changed proposals as needing review.
+## My role, assistance, and provenance
 
-**How do we know a task succeeded?**  
-A model saying “done,” an HTTP response, a passing structural check, and a useful correct result are different kinds of evidence. The project preserves VERIFIED, UNVERIFIED, and UNKNOWN distinctions.
+I set direction and requirements, assessed alternatives, tested workflows, challenged results, and guided revisions. AI tools substantially assisted with engineering, analysis, and writing, including these public summaries. I do not claim independent authorship of all code or established research expertise.
 
-**Does more orchestration earn its complexity?**  
-I want to compare useful outcomes, errors, human effort, calls, latency, and computation under comparable conditions. More agents or more elaborate documentation should not be mistaken for better results.
+The private implementation reused upstream **StarNet** components with their own authorship and license boundaries. No reused work is claimed as an original implementation. This public repo is a **documentation-only case study**, not a source release.
 
-**Can a non-specialist understand when to trust the system?**  
-Oversight depends on what a person can understand from the interface, including uncertainty, permission scope, incomplete outputs, and failure.
+**Research boundaries:** no peer-reviewed publication, commercial deployment, general safety guarantee, qualified adaptive routing, or successful end-to-end general AI planning has been demonstrated. Research uncertainty remains explicit.
 
-## What the work has surfaced so far
-
-| Observation from the project record | Why it matters | Limit |
-| --- | --- | --- |
-| A functioning control/execution path did not establish general worker competence. | The runtime and the worker need separate evaluation. | This concerns bounded development work, not a general result about model ability. |
-| A planning request ended at its output limit without a usable plan. | Incomplete output must remain visibly incomplete. | Later synthetic tests did not establish successful live planning. |
-| Early workflow comparisons had unequal tool access and narrow fixtures. | A useful-looking advantage can have a confounded explanation. | No broad superiority or economic savings claim is supported. |
-| Installer and application-control problems remained despite passing focused tests. | Passing a test suite is not the same as an independently usable product. | Owner acceptance and wider readiness remained unverified. |
-
-[Read the case notes and their evidence boundaries →](RESEARCH_NOTES.md)
-
-## My contribution, and where AI helps
-
-I direct the project, define goals and constraints, review proposed decisions, try workflows, identify problems, and guide revisions. My technical background helps me ask practical questions and persist through troubleshooting.
-
-AI tools contribute substantially to implementation, investigation, and writing—including this presentation, which was prepared with AI assistance under my direction. I do not claim to have independently written every line or to have established research expertise from owning the repository.
-
-The private implementation also reuses upstream software, including StarNet. This showcase does not claim that reused components are original work or publish their source under a new license.
-
-## Where I want to grow
-
-I am continuing to develop Python, experiment design, evaluation methods, security fundamentals, and my understanding of AI governance and safety. I want to get better at forming testable questions, distinguishing evidence from a persuasive explanation, and accepting results that challenge my assumptions.
-
-My aim is to become useful in this field through careful work, a willingness to listen, and sustained learning. Helm is a record of that effort, not a claim that the learning is finished.
-
-## Current boundaries
-
-This is exploratory work, not a finished safety system, peer-reviewed publication, compliance certification, or production-ready general agent platform. Project readiness remains unknown; adaptive routing is not qualified. Proposed future studies are not completed experiments. Avoid inferring implementation coverage or reproducibility from this public documentation alone.
-
-**Last editorial update: October 18, 2026.** Historical milestones retain their original dates; no new experiment was run for this publication.
+**Editorial revision:** November 15, 2026. No new experiments or runtime changes were performed by this presentation revision.
