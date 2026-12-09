@@ -5,6 +5,8 @@
 
 [Personal portfolio](https://thoughtformer.github.io/) · [Case study](https://thoughtformer.github.io/helm/) · [Research notes](RESEARCH_NOTES.md) · [Milestones](MILESTONES.md)
 
+**License:** Original writing is licensed under [CC BY 4.0](LICENSE) (third-party references keep their original licenses).
+
 ![AI systems research case study preview](assets/helm-case-study-preview.png)
 
 ## Why I explored it
