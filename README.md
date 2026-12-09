@@ -5,6 +5,8 @@
 
 [Personal portfolio](https://thoughtformer.github.io/) · [Case study](https://thoughtformer.github.io/helm/) · [Research notes](RESEARCH_NOTES.md) · [Milestones](MILESTONES.md)
 
+![AI systems research case study preview](assets/helm-case-study-preview.png)
+
 ## Why I explored it
 
 I wanted to understand whether existing hardware, open-source components, and AI tools could support useful work without disproportionate cost or complexity. Building a prototype exposed more fundamental questions: who authorizes actions, what can be verified independently, and how should a system communicate incomplete or unreliable results?
